@@ -31,7 +31,7 @@
 ## الأسبوع 1: مراجعة Python وأول مكالمة لـ LLM
 
 - [X] **اليوم 1:** تجهيز Python وVS Code والـ virtual environment وGitHub
-- [ ] **اليوم 2:** مراجعة functions وlists وdictionaries
+- [X] **اليوم 2:** مراجعة functions وlists وdictionaries
 - [ ] **اليوم 3:** التعامل مع الملفات وJSON والأخطاء
 - [ ] **اليوم 4:** يعني إيه LLM وtokens وprompt، وأول مكالمة من Python
 - [ ] **اليوم 5:** شات بسيط في الـ terminal بيفتكر المحادثة
